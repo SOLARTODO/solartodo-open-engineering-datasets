@@ -1,6 +1,6 @@
 # SOLARTODO Open Solar & Structural Engineering Datasets (v2.5.1)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033651.svg)](https://doi.org/10.5281/zenodo.25033651)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033650.svg)](https://doi.org/10.5281/zenodo.25033650)
 
 Open engineering datasets published by **SOLARTODO LIMITED** (https://solartodo.com) and licensed under [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
 
