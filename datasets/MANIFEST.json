@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.2.0",
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "publisher": "SOLARTODO LIMITED",
+  "organizationId": "https://solartodo.com/#organization",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "verificationPortal": "https://solartodo.com/v/",
+  "checksumsFilename": "SHA256SUMS.txt",
+  "datasets": [
+    {
+      "datasetSlug": "vertical-solar-pvgis-3climate",
+      "guideSlug": "vertical-solar-pole-autonomy-pvgis",
+      "name": "3-Climate Vertical 8-Azimuth Solar Pole PVGIS v5.3 Autonomy Dataset (Riyadh, Rotterdam, Helsinki)",
+      "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa",
+      "csvUrl": "/files/datasets/vertical-solar-pvgis-3climate.csv",
+      "csvSha256": "4f6f1cd97ff91de7b4b1438f7cffe275e4d8850ab9e999dea72e5ac41556bb42",
+      "csvBytes": 7646,
+      "jsonUrl": "/files/datasets/vertical-solar-pvgis-3climate.json",
+      "jsonSha256": "19af7201186290d98676c16a25d8e818d4c7962e3c2a5f2cbfb5966b66ed0757",
+      "jsonBytes": 30223,
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "datasetSlug": "st100-pivot-retrofit-tco",
+      "guideSlug": "center-pivot-irrigation-retrofit-tco",
+      "name": "ST-100 Center-Pivot Parallel Retrofit vs OEM Control Panel Replacement TCO Dataset",
+      "calcSha256": "b22f3b5cd8f84919071c19d5f410df25427a09c8f7dd7ba9f5f8883fc9badddc",
+      "csvUrl": "/files/datasets/st100-pivot-retrofit-tco.csv",
+      "csvSha256": "859c0737b503ec9bb4d0384751478b172692e735270f1741e12922789c211967",
+      "csvBytes": 2195,
+      "jsonUrl": "/files/datasets/st100-pivot-retrofit-tco.json",
+      "jsonSha256": "5be17bac0e02120ef1a80e73940d5f882f0a9167a13d384af491dd495547c4df",
+      "jsonBytes": 13345,
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "datasetSlug": "skyhub-mission-energy-balance",
+      "guideSlug": "skyhub-drone-tower-energy-balance",
+      "name": "SKYHUB-OCT12 Mono-Si vs SKYHUB-CYL12 CIGS 3-Climate Mission Energy Balance Dataset",
+      "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46",
+      "csvUrl": "/files/datasets/skyhub-mission-energy-balance.csv",
+      "csvSha256": "8816bd4d39f52f63179bc98d8734c5bbcc1933dbbef23178370f048de5318779",
+      "csvBytes": 14916,
+      "jsonUrl": "/files/datasets/skyhub-mission-energy-balance.json",
+      "jsonSha256": "1bb493692d21448e9ef276bfe147f0ebc728361fb9c443f2bc3b7dae13a9c7b5",
+      "jsonBytes": 57010,
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "datasetSlug": "aluminum-pole-en1999-wind-screening",
+      "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
+      "name": "EN 1999-1-1 / AASHTO LRFD / SBC 301 Aluminum Pole Structural Wind Screening Dataset",
+      "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea",
+      "csvUrl": "/files/datasets/aluminum-pole-en1999-wind-screening.csv",
+      "csvSha256": "f3c6e91b0266e7be25abeccc1c671dfe609fa1995b695b2e35ced1013d4e88dd",
+      "csvBytes": 4490,
+      "jsonUrl": "/files/datasets/aluminum-pole-en1999-wind-screening.json",
+      "jsonSha256": "44485e6220a67bad1582f8ac39802c093df08faf33a1a56b4695f58f46db2bf4",
+      "jsonBytes": 26378,
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "files": [
+    {
+      "filename": "aluminum-pole-en1999-wind-screening.csv",
+      "bytes": 4490,
+      "sha256": "f3c6e91b0266e7be25abeccc1c671dfe609fa1995b695b2e35ced1013d4e88dd",
+      "mime_type": "text/csv",
+      "url": "/files/datasets/aluminum-pole-en1999-wind-screening.csv",
+      "datasetSlug": "aluminum-pole-en1999-wind-screening",
+      "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
+      "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea"
+    },
+    {
+      "filename": "aluminum-pole-en1999-wind-screening.json",
+      "bytes": 26378,
+      "sha256": "44485e6220a67bad1582f8ac39802c093df08faf33a1a56b4695f58f46db2bf4",
+      "mime_type": "application/json",
+      "url": "/files/datasets/aluminum-pole-en1999-wind-screening.json",
+      "datasetSlug": "aluminum-pole-en1999-wind-screening",
+      "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
+      "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea"
+    },
+    {
+      "filename": "skyhub-mission-energy-balance.csv",
+      "bytes": 14916,
+      "sha256": "8816bd4d39f52f63179bc98d8734c5bbcc1933dbbef23178370f048de5318779",
+      "mime_type": "text/csv",
+      "url": "/files/datasets/skyhub-mission-energy-balance.csv",
+      "datasetSlug": "skyhub-mission-energy-balance",
+      "guideSlug": "skyhub-drone-tower-energy-balance",
+      "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46"
+    },
+    {
+      "filename": "skyhub-mission-energy-balance.json",
+      "bytes": 57010,
+      "sha256": "1bb493692d21448e9ef276bfe147f0ebc728361fb9c443f2bc3b7dae13a9c7b5",
+      "mime_type": "application/json",
+      "url": "/files/datasets/skyhub-mission-energy-balance.json",
+      "datasetSlug": "skyhub-mission-energy-balance",
+      "guideSlug": "skyhub-drone-tower-energy-balance",
+      "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46"
+    },
+    {
+      "filename": "st100-pivot-retrofit-tco.csv",
+      "bytes": 2195,
+      "sha256": "859c0737b503ec9bb4d0384751478b172692e735270f1741e12922789c211967",
+      "mime_type": "text/csv",
+      "url": "/files/datasets/st100-pivot-retrofit-tco.csv",
+      "datasetSlug": "st100-pivot-retrofit-tco",
+      "guideSlug": "center-pivot-irrigation-retrofit-tco",
+      "calcSha256": "b22f3b5cd8f84919071c19d5f410df25427a09c8f7dd7ba9f5f8883fc9badddc"
+    },
+    {
+      "filename": "st100-pivot-retrofit-tco.json",
+      "bytes": 13345,
+      "sha256": "5be17bac0e02120ef1a80e73940d5f882f0a9167a13d384af491dd495547c4df",
+      "mime_type": "application/json",
+      "url": "/files/datasets/st100-pivot-retrofit-tco.json",
+      "datasetSlug": "st100-pivot-retrofit-tco",
+      "guideSlug": "center-pivot-irrigation-retrofit-tco",
+      "calcSha256": "b22f3b5cd8f84919071c19d5f410df25427a09c8f7dd7ba9f5f8883fc9badddc"
+    },
+    {
+      "filename": "vertical-solar-pvgis-3climate.csv",
+      "bytes": 7646,
+      "sha256": "4f6f1cd97ff91de7b4b1438f7cffe275e4d8850ab9e999dea72e5ac41556bb42",
+      "mime_type": "text/csv",
+      "url": "/files/datasets/vertical-solar-pvgis-3climate.csv",
+      "datasetSlug": "vertical-solar-pvgis-3climate",
+      "guideSlug": "vertical-solar-pole-autonomy-pvgis",
+      "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa"
+    },
+    {
+      "filename": "vertical-solar-pvgis-3climate.json",
+      "bytes": 30223,
+      "sha256": "19af7201186290d98676c16a25d8e818d4c7962e3c2a5f2cbfb5966b66ed0757",
+      "mime_type": "application/json",
+      "url": "/files/datasets/vertical-solar-pvgis-3climate.json",
+      "datasetSlug": "vertical-solar-pvgis-3climate",
+      "guideSlug": "vertical-solar-pole-autonomy-pvgis",
+      "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa"
+    }
+  ]
+}

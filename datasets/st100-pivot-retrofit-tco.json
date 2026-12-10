@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "1.2.0",
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "datasetSlug": "st100-pivot-retrofit-tco",
+  "guideSlug": "center-pivot-irrigation-retrofit-tco",
+  "calcSha256": "b22f3b5cd8f84919071c19d5f410df25427a09c8f7dd7ba9f5f8883fc9badddc",
+  "name": "ST-100 Center-Pivot Parallel Retrofit vs OEM Control Panel Replacement TCO Dataset",
+  "description": "CC-BY-4.0 5-year TCO, CapEx avoidance, simple payback, and outage comparison dataset for SOLARTODO ST-100 parallel non-invasive retrofit ($1,200-$2,400 band, $1,800 midpoint) versus OEM control panel replacement ($8,000-$14,000 band, $11,000 midpoint) across 1 to 50 center-pivot fleets and low-use failure bounds.",
+  "publisher": {
+    "name": "SOLARTODO LIMITED",
+    "id": "https://solartodo.com/#organization",
+    "author": "SOLARTODO Systems Engineering"
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "temporalCoverage": "2026/2031",
+  "spatialCoverage": "Global irrigated commercial farms (Valley, Lindsay Zimmatic, Reinke, Pierce fleets)",
+  "provenance": {
+    "source": "SOLARTODO ST-100 Public Indicative TCO Model (Release 20261206-r4 / ST100-WIRING-EN-R1)",
+    "pricingPolicy": "Public coarse indicative USD bands only; zero private factory BOM or CNY unit costs.",
+    "comparatorDisclosure": "OEM Control Panel Replacement ($8,000-$14,000) only; not a complete new structural steel pivot machine."
+  },
+  "rowCount": 12,
+  "columns": [
+    {
+      "name": "scenario_id",
+      "unit": "code",
+      "description": "Scenario or sensitivity run identifier (S1-S4 locked scenarios + SENS1-SENS8 sensitivity runs)"
+    },
+    {
+      "name": "case_label",
+      "unit": "text",
+      "description": "Human-readable fleet scale and utilization case description"
+    },
+    {
+      "name": "pivot_count",
+      "unit": "pivots",
+      "description": "Number of center-pivot or linear-move machines retrofitted"
+    },
+    {
+      "name": "annual_runtime_hours",
+      "unit": "h/yr",
+      "description": "Operating irrigation runtime per pivot per year"
+    },
+    {
+      "name": "st100_capex_unit_usd",
+      "unit": "USD/pivot",
+      "description": "ST-100 indicative unit CapEx (public band $1,200-$2,400, midpoint $1,800)"
+    },
+    {
+      "name": "oem_panel_capex_unit_usd",
+      "unit": "USD/pivot",
+      "description": "Full OEM control panel replacement unit CapEx (band $8,000-$14,000, midpoint $11,000)"
+    },
+    {
+      "name": "st100_capex_total_usd",
+      "unit": "USD",
+      "description": "Total fleet ST-100 equipment CapEx"
+    },
+    {
+      "name": "oem_panel_capex_total_usd",
+      "unit": "USD",
+      "description": "Total fleet OEM control panel replacement CapEx"
+    },
+    {
+      "name": "avoided_capex_usd",
+      "unit": "USD",
+      "description": "Immediate equipment CapEx avoided by choosing ST-100 over OEM panel swap"
+    },
+    {
+      "name": "gross_savings_unit_yr_usd",
+      "unit": "USD/yr",
+      "description": "Annual pump-energy and truck-roll gross savings per pivot"
+    },
+    {
+      "name": "st100_comms_unit_yr_usd",
+      "unit": "USD/yr",
+      "description": "Annual open SCADA/MQTT telemetry connectivity OpEx per pivot"
+    },
+    {
+      "name": "net_annual_savings_total_usd",
+      "unit": "USD/yr",
+      "description": "Fleet net annual operational savings after connectivity OpEx"
+    },
+    {
+      "name": "simple_payback_years",
+      "unit": "years",
+      "description": "ST-100 equipment simple payback period (st100_capex_total_usd / net_annual_savings_total_usd)"
+    },
+    {
+      "name": "five_year_net_value_usd",
+      "unit": "USD",
+      "description": "5-year net economic value (5*gross_savings - ST100_CapEx - 5*comms)"
+    },
+    {
+      "name": "st100_irrigation_outage_h",
+      "unit": "hours",
+      "description": "Cumulative crop irrigation interruption hours during ST-100 retrofit (0 h; LOTO tie-in separate)"
+    },
+    {
+      "name": "loto_tie_in_minutes_per_pivot",
+      "unit": "min",
+      "description": "Mandatory OSHA 1910.333 de-energized electrical LOTO tie-in window per pivot (15-30 min)"
+    },
+    {
+      "name": "oem_panel_outage_h",
+      "unit": "hours",
+      "description": "Cumulative panel-replacement outage hours across fleet at 16 h/pivot"
+    },
+    {
+      "name": "horizon_5yr_verdict",
+      "unit": "enum",
+      "description": "Economic payback verdict against 5-year horizon (PASS_WITHIN_5YR or NO_PAYBACK_IN_5YR)"
+    }
+  ],
+  "rows": [
+    {
+      "scenario_id": "S1",
+      "case_label": "Single-pivot commercial baseline (midpoint $1,800 vs $11,000)",
+      "pivot_count": 1,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 1800,
+      "oem_panel_capex_total_usd": 11000,
+      "avoided_capex_usd": 9200,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 800,
+      "simple_payback_years": 2.25,
+      "five_year_net_value_usd": 2200,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 16,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "S2",
+      "case_label": "10-pivot commercial farm fleet (midpoint $1,800 vs $11,000)",
+      "pivot_count": 10,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 18000,
+      "oem_panel_capex_total_usd": 110000,
+      "avoided_capex_usd": 92000,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 8000,
+      "simple_payback_years": 2.25,
+      "five_year_net_value_usd": 22000,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 160,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "S3",
+      "case_label": "50-pivot agro-industrial fleet (midpoint $1,800 vs $11,000)",
+      "pivot_count": 50,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 90000,
+      "oem_panel_capex_total_usd": 550000,
+      "avoided_capex_usd": 460000,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 40000,
+      "simple_payback_years": 2.25,
+      "five_year_net_value_usd": 110000,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 800,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "S4",
+      "case_label": "Low-utilization seasonal backup pivot (<350 h/yr, failure boundary)",
+      "pivot_count": 1,
+      "annual_runtime_hours": 320,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 1800,
+      "oem_panel_capex_total_usd": 11000,
+      "avoided_capex_usd": 9200,
+      "gross_savings_unit_yr_usd": 300,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 150,
+      "simple_payback_years": 12.0,
+      "five_year_net_value_usd": -1050,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 16,
+      "horizon_5yr_verdict": "NO_PAYBACK_IN_5YR"
+    },
+    {
+      "scenario_id": "SENS1",
+      "case_label": "1-pivot low-band CapEx ($1,200 ST-100 vs $8,000 OEM panel)",
+      "pivot_count": 1,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 1200,
+      "oem_panel_capex_unit_usd": 8000,
+      "st100_capex_total_usd": 1200,
+      "oem_panel_capex_total_usd": 8000,
+      "avoided_capex_usd": 6800,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 800,
+      "simple_payback_years": 1.5,
+      "five_year_net_value_usd": 2800,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 16,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "SENS2",
+      "case_label": "1-pivot high-band CapEx ($2,400 ST-100 vs $14,000 OEM panel)",
+      "pivot_count": 1,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 2400,
+      "oem_panel_capex_unit_usd": 14000,
+      "st100_capex_total_usd": 2400,
+      "oem_panel_capex_total_usd": 14000,
+      "avoided_capex_usd": 11600,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 800,
+      "simple_payback_years": 3.0,
+      "five_year_net_value_usd": 1600,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 16,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "SENS3",
+      "case_label": "5-pivot mid-size commercial farm baseline",
+      "pivot_count": 5,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 9000,
+      "oem_panel_capex_total_usd": 55000,
+      "avoided_capex_usd": 46000,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 4000,
+      "simple_payback_years": 2.25,
+      "five_year_net_value_usd": 11000,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 80,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "SENS4",
+      "case_label": "25-pivot regional cooperative fleet baseline",
+      "pivot_count": 25,
+      "annual_runtime_hours": 1800,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 45000,
+      "oem_panel_capex_total_usd": 275000,
+      "avoided_capex_usd": 230000,
+      "gross_savings_unit_yr_usd": 950,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 20000,
+      "simple_payback_years": 2.25,
+      "five_year_net_value_usd": 55000,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 400,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "SENS5",
+      "case_label": "1-pivot exact 5-year breakeven savings threshold ($510/yr gross)",
+      "pivot_count": 1,
+      "annual_runtime_hours": 650,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 1800,
+      "oem_panel_capex_total_usd": 11000,
+      "avoided_capex_usd": 9200,
+      "gross_savings_unit_yr_usd": 510,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 360,
+      "simple_payback_years": 5.0,
+      "five_year_net_value_usd": 0,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 16,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "SENS6",
+      "case_label": "1-pivot marginal sub-threshold savings ($450/yr gross, >5 yr)",
+      "pivot_count": 1,
+      "annual_runtime_hours": 550,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 1800,
+      "oem_panel_capex_total_usd": 11000,
+      "avoided_capex_usd": 9200,
+      "gross_savings_unit_yr_usd": 450,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 300,
+      "simple_payback_years": 6.0,
+      "five_year_net_value_usd": -300,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 16,
+      "horizon_5yr_verdict": "NO_PAYBACK_IN_5YR"
+    },
+    {
+      "scenario_id": "SENS7",
+      "case_label": "10-pivot moderate seasonal utilization ($650/yr gross)",
+      "pivot_count": 10,
+      "annual_runtime_hours": 1100,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 18000,
+      "oem_panel_capex_total_usd": 110000,
+      "avoided_capex_usd": 92000,
+      "gross_savings_unit_yr_usd": 650,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 5000,
+      "simple_payback_years": 3.6,
+      "five_year_net_value_usd": 7000,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 160,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    },
+    {
+      "scenario_id": "SENS8",
+      "case_label": "10-pivot intensive arid double-crop fleet ($1,250/yr gross)",
+      "pivot_count": 10,
+      "annual_runtime_hours": 2600,
+      "st100_capex_unit_usd": 1800,
+      "oem_panel_capex_unit_usd": 11000,
+      "st100_capex_total_usd": 18000,
+      "oem_panel_capex_total_usd": 110000,
+      "avoided_capex_usd": 92000,
+      "gross_savings_unit_yr_usd": 1250,
+      "st100_comms_unit_yr_usd": 150,
+      "net_annual_savings_total_usd": 11000,
+      "simple_payback_years": 1.64,
+      "five_year_net_value_usd": 37000,
+      "st100_irrigation_outage_h": 0,
+      "loto_tie_in_minutes_per_pivot": "15-30",
+      "oem_panel_outage_h": 160,
+      "horizon_5yr_verdict": "PASS_WITHIN_5YR"
+    }
+  ]
+}

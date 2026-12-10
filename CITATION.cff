@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them using the metadata below."
+type: dataset
+title: "SOLARTODO Open Solar & Structural Engineering Datasets"
+version: "2.5.0"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+authors:
+  - name: "SOLARTODO LIMITED"
+url: "https://solartodo.com/guides"
+repository-code: "https://github.com/SOLARTODO/solartodo-open-engineering-datasets"

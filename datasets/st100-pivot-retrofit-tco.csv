@@ -1,0 +1,13 @@
+scenario_id,case_label,pivot_count,annual_runtime_hours,st100_capex_unit_usd,oem_panel_capex_unit_usd,st100_capex_total_usd,oem_panel_capex_total_usd,avoided_capex_usd,gross_savings_unit_yr_usd,st100_comms_unit_yr_usd,net_annual_savings_total_usd,simple_payback_years,five_year_net_value_usd,st100_irrigation_outage_h,loto_tie_in_minutes_per_pivot,oem_panel_outage_h,horizon_5yr_verdict
+S1,"Single-pivot commercial baseline (midpoint $1,800 vs $11,000)",1,1800,1800,11000,1800,11000,9200,950,150,800,2.25,2200,0,15-30,16,PASS_WITHIN_5YR
+S2,"10-pivot commercial farm fleet (midpoint $1,800 vs $11,000)",10,1800,1800,11000,18000,110000,92000,950,150,8000,2.25,22000,0,15-30,160,PASS_WITHIN_5YR
+S3,"50-pivot agro-industrial fleet (midpoint $1,800 vs $11,000)",50,1800,1800,11000,90000,550000,460000,950,150,40000,2.25,110000,0,15-30,800,PASS_WITHIN_5YR
+S4,"Low-utilization seasonal backup pivot (<350 h/yr, failure boundary)",1,320,1800,11000,1800,11000,9200,300,150,150,12.0,-1050,0,15-30,16,NO_PAYBACK_IN_5YR
+SENS1,"1-pivot low-band CapEx ($1,200 ST-100 vs $8,000 OEM panel)",1,1800,1200,8000,1200,8000,6800,950,150,800,1.5,2800,0,15-30,16,PASS_WITHIN_5YR
+SENS2,"1-pivot high-band CapEx ($2,400 ST-100 vs $14,000 OEM panel)",1,1800,2400,14000,2400,14000,11600,950,150,800,3.0,1600,0,15-30,16,PASS_WITHIN_5YR
+SENS3,5-pivot mid-size commercial farm baseline,5,1800,1800,11000,9000,55000,46000,950,150,4000,2.25,11000,0,15-30,80,PASS_WITHIN_5YR
+SENS4,25-pivot regional cooperative fleet baseline,25,1800,1800,11000,45000,275000,230000,950,150,20000,2.25,55000,0,15-30,400,PASS_WITHIN_5YR
+SENS5,1-pivot exact 5-year breakeven savings threshold ($510/yr gross),1,650,1800,11000,1800,11000,9200,510,150,360,5.0,0,0,15-30,16,PASS_WITHIN_5YR
+SENS6,"1-pivot marginal sub-threshold savings ($450/yr gross, >5 yr)",1,550,1800,11000,1800,11000,9200,450,150,300,6.0,-300,0,15-30,16,NO_PAYBACK_IN_5YR
+SENS7,10-pivot moderate seasonal utilization ($650/yr gross),10,1100,1800,11000,18000,110000,92000,650,150,5000,3.6,7000,0,15-30,160,PASS_WITHIN_5YR
+SENS8,"10-pivot intensive arid double-crop fleet ($1,250/yr gross)",10,2600,1800,11000,18000,110000,92000,1250,150,11000,1.64,37000,0,15-30,160,PASS_WITHIN_5YR

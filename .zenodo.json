@@ -1,0 +1,34 @@
+{
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "title": "SOLARTODO Open Solar & Structural Engineering Datasets (v2.5.0)",
+  "version": "2.5.0",
+  "publication_date": "2026-12-09",
+  "description": "Four open engineering datasets published by SOLARTODO LIMITED under CC-BY-4.0: a 3-climate (Riyadh, Rotterdam, Helsinki) vertical 8-azimuth solar pole energy-yield dataset derived from EU JRC PVGIS v5.3; an ST-100 center-pivot parallel retrofit vs OEM control panel replacement 5-year comparison dataset; a SKYHUB-OCT12 mono-Si vs SKYHUB-CYL12 CIGS 3-climate mission energy balance dataset; and an EN 1999-1-1 / AASHTO LRFD / SBC 301 aluminum pole structural wind screening dataset. All files are mirrored byte-for-byte from https://solartodo.com/files/datasets/ and can be verified with datasets/SHA256SUMS.txt. Engineering screening results are preliminary selection reference only; construction must follow project-issued construction drawings.",
+  "creators": [
+    {
+      "name": "SOLARTODO Systems Engineering",
+      "affiliation": "SOLARTODO LIMITED"
+    }
+  ],
+  "keywords": [
+    "open data",
+    "solar pole",
+    "PVGIS",
+    "aluminum pole",
+    "wind screening",
+    "EN 1999-1-1",
+    "center-pivot irrigation",
+    "drone tower energy balance"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://solartodo.com/datasets/vertical-solar-pvgis-3climate", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://solartodo.com/datasets/st100-pivot-retrofit-tco", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://solartodo.com/datasets/skyhub-mission-energy-balance", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://solartodo.com/datasets/aluminum-pole-en1999-wind-screening", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://solartodo.com/guides/vertical-solar-pole-autonomy-pvgis", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://solartodo.com/guides/center-pivot-irrigation-retrofit-tco", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://solartodo.com/guides/skyhub-drone-tower-energy-balance", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://solartodo.com/guides/aluminum-pole-wind-load-en1999-aashto-sbc301", "relation": "isDocumentedBy", "scheme": "url"}
+  ]
+}
