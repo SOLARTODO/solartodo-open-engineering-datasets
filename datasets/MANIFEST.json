@@ -30,8 +30,8 @@
       "csvSha256": "859c0737b503ec9bb4d0384751478b172692e735270f1741e12922789c211967",
       "csvBytes": 2195,
       "jsonUrl": "/files/datasets/st100-pivot-retrofit-tco.json",
-      "jsonSha256": "5be17bac0e02120ef1a80e73940d5f882f0a9167a13d384af491dd495547c4df",
-      "jsonBytes": 13345,
+      "jsonSha256": "b6e0c734c089c05e467b14a95675a2e47bb86056977db8d399933f8c65455d3d",
+      "jsonBytes": 13365,
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -114,8 +114,8 @@
     },
     {
       "filename": "st100-pivot-retrofit-tco.json",
-      "bytes": 13345,
-      "sha256": "5be17bac0e02120ef1a80e73940d5f882f0a9167a13d384af491dd495547c4df",
+      "bytes": 13365,
+      "sha256": "b6e0c734c089c05e467b14a95675a2e47bb86056977db8d399933f8c65455d3d",
       "mime_type": "application/json",
       "url": "/files/datasets/st100-pivot-retrofit-tco.json",
       "datasetSlug": "st100-pivot-retrofit-tco",

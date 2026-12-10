@@ -17,7 +17,7 @@
   "spatialCoverage": "Global irrigated commercial farms (Valley, Lindsay Zimmatic, Reinke, Pierce fleets)",
   "provenance": {
     "source": "SOLARTODO ST-100 Public Indicative TCO Model (Release 20261206-r4 / ST100-WIRING-EN-R1)",
-    "pricingPolicy": "Public coarse indicative USD bands only; zero private factory BOM or CNY unit costs.",
+    "pricingPolicy": "Public coarse indicative USD bands only; zero private factory BOM or local-currency internal unit costs.",
     "comparatorDisclosure": "OEM Control Panel Replacement ($8,000-$14,000) only; not a complete new structural steel pivot machine."
   },
   "rowCount": 12,
