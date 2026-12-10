@@ -1,8 +1,8 @@
 {
   "upload_type": "dataset",
   "license": "cc-by-4.0",
-  "title": "SOLARTODO Open Solar & Structural Engineering Datasets (v2.5.0)",
-  "version": "2.5.0",
+  "title": "SOLARTODO Open Solar & Structural Engineering Datasets (v2.5.1)",
+  "version": "2.5.1",
   "publication_date": "2026-12-09",
   "description": "Four open engineering datasets published by SOLARTODO LIMITED under CC-BY-4.0: a 3-climate (Riyadh, Rotterdam, Helsinki) vertical 8-azimuth solar pole energy-yield dataset derived from EU JRC PVGIS v5.3; an ST-100 center-pivot parallel retrofit vs OEM control panel replacement 5-year comparison dataset; a SKYHUB-OCT12 mono-Si vs SKYHUB-CYL12 CIGS 3-climate mission energy balance dataset; and an EN 1999-1-1 / AASHTO LRFD / SBC 301 aluminum pole structural wind screening dataset. All files are mirrored byte-for-byte from https://solartodo.com/files/datasets/ and can be verified with datasets/SHA256SUMS.txt. Engineering screening results are preliminary selection reference only; construction must follow project-issued construction drawings.",
   "creators": [

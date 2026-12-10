@@ -1,8 +1,8 @@
-# SOLARTODO Open Solar & Structural Engineering Datasets (v2.5.0)
+# SOLARTODO Open Solar & Structural Engineering Datasets (v2.5.1)
 
 Open engineering datasets published by **SOLARTODO LIMITED** (https://solartodo.com) and licensed under [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-This repository mirrors, byte-for-byte, the four datasets published at https://solartodo.com/files/datasets/. Version **v2.5.0**.
+This repository mirrors, byte-for-byte, the four datasets published at https://solartodo.com/files/datasets/. Version **v2.5.1**.
 
 ## Datasets
 
@@ -64,7 +64,11 @@ The same checksums file is published at https://solartodo.com/files/datasets/SHA
 
 Please cite this repository using the metadata in [CITATION.cff](CITATION.cff):
 
-> SOLARTODO LIMITED (2026). *SOLARTODO Open Solar & Structural Engineering Datasets* (v2.5.0). https://github.com/SOLARTODO/solartodo-open-engineering-datasets
+> SOLARTODO LIMITED (2026). *SOLARTODO Open Solar & Structural Engineering Datasets* (v2.5.1). https://github.com/SOLARTODO/solartodo-open-engineering-datasets
+
+## Changelog
+
+- 2.5.1 — metadata release for Zenodo archiving; data files unchanged from 2.5.0
 
 ## License
 
