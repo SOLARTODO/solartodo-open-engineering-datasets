@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-09T00:00:00Z",
   "datasetSlug": "aluminum-pole-en1999-wind-screening",
   "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
-  "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea",
+  "calcSha256": "7bffee1e012eecef6e5d2b9f74016827284e14a91a0894fdd1753da3c1e0e77d",
   "name": "EN 1999-1-1 / AASHTO LRFD / SBC 301 Aluminum Pole Structural Wind Screening Dataset",
   "description": "CC-BY-4.0 deterministic 28-row wind-load screening dataset (30 to 65 m/s) for EN AW-6082-T6 aluminum poles covering SOLARTODO SNT-FPL-120-OCT250, stiffened and unstiffened SKYHUB-OCT12, and SKYHUB-CYL12 with welded HAZ bending (113.64 MPa), Class 3 local buckling b/t, and SLS H/100 deflection checks.",
   "publisher": {

@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-09T00:00:00Z",
   "datasetSlug": "skyhub-mission-energy-balance",
   "guideSlug": "skyhub-drone-tower-energy-balance",
-  "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46",
+  "calcSha256": "c9a8befadceb4f7b9979488c36a1e7ff73a8c15d0c055e6bdc1625306eb93552",
   "name": "SKYHUB-OCT12 Mono-Si vs SKYHUB-CYL12 CIGS 3-Climate Mission Energy Balance Dataset",
   "description": "CC-BY-4.0 72-row monthly PVGIS v5.3 energy balance dataset comparing SOLARTODO SKYHUB-OCT12 (3.0 kWp mono-Si) and SKYHUB-CYL12 (2.5 kWp CIGS, 0.9891 derived factor) across Riyadh, Rotterdam, and Helsinki under 4,965 Wh/d full mission, 5,254 Wh/d peak summer, and 3,600 Wh/d Eco-EMS drone loads.",
   "publisher": {

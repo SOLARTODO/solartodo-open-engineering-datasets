@@ -12,12 +12,12 @@
       "datasetSlug": "vertical-solar-pvgis-3climate",
       "guideSlug": "vertical-solar-pole-autonomy-pvgis",
       "name": "3-Climate Vertical 8-Azimuth Solar Pole PVGIS v5.3 Autonomy Dataset (Riyadh, Rotterdam, Helsinki)",
-      "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa",
+      "calcSha256": "91c97ac416fe6b05e03099d0ea67580390573bd86a9fdb3ce1169eb87b89748e",
       "csvUrl": "/files/datasets/vertical-solar-pvgis-3climate.csv",
       "csvSha256": "4f6f1cd97ff91de7b4b1438f7cffe275e4d8850ab9e999dea72e5ac41556bb42",
       "csvBytes": 7646,
       "jsonUrl": "/files/datasets/vertical-solar-pvgis-3climate.json",
-      "jsonSha256": "19af7201186290d98676c16a25d8e818d4c7962e3c2a5f2cbfb5966b66ed0757",
+      "jsonSha256": "c874e5b8bd433bb7e7496b0bff5008026474b3e55718169681ac94607d40b019",
       "jsonBytes": 30223,
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
@@ -38,12 +38,12 @@
       "datasetSlug": "skyhub-mission-energy-balance",
       "guideSlug": "skyhub-drone-tower-energy-balance",
       "name": "SKYHUB-OCT12 Mono-Si vs SKYHUB-CYL12 CIGS 3-Climate Mission Energy Balance Dataset",
-      "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46",
+      "calcSha256": "c9a8befadceb4f7b9979488c36a1e7ff73a8c15d0c055e6bdc1625306eb93552",
       "csvUrl": "/files/datasets/skyhub-mission-energy-balance.csv",
       "csvSha256": "8816bd4d39f52f63179bc98d8734c5bbcc1933dbbef23178370f048de5318779",
       "csvBytes": 14916,
       "jsonUrl": "/files/datasets/skyhub-mission-energy-balance.json",
-      "jsonSha256": "1bb493692d21448e9ef276bfe147f0ebc728361fb9c443f2bc3b7dae13a9c7b5",
+      "jsonSha256": "0ee473ef1056d684e1acf0f277e87ef133c582f6053ae3ff3062b5a7e3f7b9c5",
       "jsonBytes": 57010,
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
@@ -51,12 +51,12 @@
       "datasetSlug": "aluminum-pole-en1999-wind-screening",
       "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
       "name": "EN 1999-1-1 / AASHTO LRFD / SBC 301 Aluminum Pole Structural Wind Screening Dataset",
-      "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea",
+      "calcSha256": "7bffee1e012eecef6e5d2b9f74016827284e14a91a0894fdd1753da3c1e0e77d",
       "csvUrl": "/files/datasets/aluminum-pole-en1999-wind-screening.csv",
       "csvSha256": "f3c6e91b0266e7be25abeccc1c671dfe609fa1995b695b2e35ced1013d4e88dd",
       "csvBytes": 4490,
       "jsonUrl": "/files/datasets/aluminum-pole-en1999-wind-screening.json",
-      "jsonSha256": "44485e6220a67bad1582f8ac39802c093df08faf33a1a56b4695f58f46db2bf4",
+      "jsonSha256": "b99ace5ca6b1d6e15210cd1ff79f079a9107914dab1cdf92b7774514ed656413",
       "jsonBytes": 26378,
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
@@ -70,17 +70,17 @@
       "url": "/files/datasets/aluminum-pole-en1999-wind-screening.csv",
       "datasetSlug": "aluminum-pole-en1999-wind-screening",
       "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
-      "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea"
+      "calcSha256": "7bffee1e012eecef6e5d2b9f74016827284e14a91a0894fdd1753da3c1e0e77d"
     },
     {
       "filename": "aluminum-pole-en1999-wind-screening.json",
       "bytes": 26378,
-      "sha256": "44485e6220a67bad1582f8ac39802c093df08faf33a1a56b4695f58f46db2bf4",
+      "sha256": "b99ace5ca6b1d6e15210cd1ff79f079a9107914dab1cdf92b7774514ed656413",
       "mime_type": "application/json",
       "url": "/files/datasets/aluminum-pole-en1999-wind-screening.json",
       "datasetSlug": "aluminum-pole-en1999-wind-screening",
       "guideSlug": "aluminum-pole-wind-load-en1999-aashto-sbc301",
-      "calcSha256": "169a509c33b7b5f5dc96e4213b962e5e4df19f51f157244ace2bbc3b9710e1ea"
+      "calcSha256": "7bffee1e012eecef6e5d2b9f74016827284e14a91a0894fdd1753da3c1e0e77d"
     },
     {
       "filename": "skyhub-mission-energy-balance.csv",
@@ -90,17 +90,17 @@
       "url": "/files/datasets/skyhub-mission-energy-balance.csv",
       "datasetSlug": "skyhub-mission-energy-balance",
       "guideSlug": "skyhub-drone-tower-energy-balance",
-      "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46"
+      "calcSha256": "c9a8befadceb4f7b9979488c36a1e7ff73a8c15d0c055e6bdc1625306eb93552"
     },
     {
       "filename": "skyhub-mission-energy-balance.json",
       "bytes": 57010,
-      "sha256": "1bb493692d21448e9ef276bfe147f0ebc728361fb9c443f2bc3b7dae13a9c7b5",
+      "sha256": "0ee473ef1056d684e1acf0f277e87ef133c582f6053ae3ff3062b5a7e3f7b9c5",
       "mime_type": "application/json",
       "url": "/files/datasets/skyhub-mission-energy-balance.json",
       "datasetSlug": "skyhub-mission-energy-balance",
       "guideSlug": "skyhub-drone-tower-energy-balance",
-      "calcSha256": "1f345ff97b94173aa0b4d95bd245653d98327f3df13f65ddaf428f846bb6ed46"
+      "calcSha256": "c9a8befadceb4f7b9979488c36a1e7ff73a8c15d0c055e6bdc1625306eb93552"
     },
     {
       "filename": "st100-pivot-retrofit-tco.csv",
@@ -130,17 +130,17 @@
       "url": "/files/datasets/vertical-solar-pvgis-3climate.csv",
       "datasetSlug": "vertical-solar-pvgis-3climate",
       "guideSlug": "vertical-solar-pole-autonomy-pvgis",
-      "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa"
+      "calcSha256": "91c97ac416fe6b05e03099d0ea67580390573bd86a9fdb3ce1169eb87b89748e"
     },
     {
       "filename": "vertical-solar-pvgis-3climate.json",
       "bytes": 30223,
-      "sha256": "19af7201186290d98676c16a25d8e818d4c7962e3c2a5f2cbfb5966b66ed0757",
+      "sha256": "c874e5b8bd433bb7e7496b0bff5008026474b3e55718169681ac94607d40b019",
       "mime_type": "application/json",
       "url": "/files/datasets/vertical-solar-pvgis-3climate.json",
       "datasetSlug": "vertical-solar-pvgis-3climate",
       "guideSlug": "vertical-solar-pole-autonomy-pvgis",
-      "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa"
+      "calcSha256": "91c97ac416fe6b05e03099d0ea67580390573bd86a9fdb3ce1169eb87b89748e"
     }
   ]
 }

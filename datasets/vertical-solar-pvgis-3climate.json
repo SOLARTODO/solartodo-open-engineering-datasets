@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-09T00:00:00Z",
   "datasetSlug": "vertical-solar-pvgis-3climate",
   "guideSlug": "vertical-solar-pole-autonomy-pvgis",
-  "calcSha256": "e95d8c7ff44fe54dc6d3e933612d575ba8aaba46f926302792a2ed3a9abf34fa",
+  "calcSha256": "91c97ac416fe6b05e03099d0ea67580390573bd86a9fdb3ce1169eb87b89748e",
   "name": "3-Climate Vertical 8-Azimuth Solar Pole PVGIS v5.3 Autonomy Dataset (Riyadh, Rotterdam, Helsinki)",
   "description": "CC-BY-4.0 monthly energy yield and winter deficit screening dataset derived from EU JRC PVGIS v5.3 SARAH3 8-azimuth 90-degree free-mount crystSi snapshots across Riyadh, Rotterdam, and Helsinki for SOLARTODO SNT-FPL-120-OCT250 (3.12 kWp) and SNT-FPL-120-OCT480-AGX (5.0 kWp) at 71 W and 120 W loads.",
   "publisher": {
